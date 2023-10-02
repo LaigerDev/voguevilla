@@ -46,8 +46,11 @@
                     <td>
                         {% if order.is_ordered %}
                             <h6 style="color: green;">Successfull</h6>
+                        {% elif order.status == 'Cancelled' %}
+                            <h6 style="color: red;">{{order.status}}</h6>
                         {% else %}
-                            <h6 style="color: red;">Cancelled</h6>
+                        <h6 style="color: rgb(31, 200, 247);">{{order.status}}</h6>
+
                         {% endif %}
                     </td>
 
